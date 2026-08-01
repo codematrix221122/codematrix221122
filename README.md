@@ -15,7 +15,7 @@ Currently, I am building real-world projects to strengthen my skills in:
 - Power BI
 - Tableau
 
-## Currently Studying (2nd Year of STUDY)
+## Current Coursework
 
 - COMP1010 – Fundamentals of Computer Science
 - COMP2200 – Data Science
@@ -24,20 +24,31 @@ Currently, I am building real-world projects to strengthen my skills in:
 
 ## Current Goals
 
-- Build 3 high-quality Data Analytics portfolio projects
-- Prepare for Data Analyst & Business Intelligence internships
-- Improve SQL and Python skills
-- Develop an interview-ready GitHub portfolio
+✔ Build 3 portfolio projects
 
-## Technologies
+✔ Secure a Data Analyst internship
 
-- SQL
-- Python
-- Excel
-- Power BI
-- Tableau
-- Git
-- GitHub
+✔ Strengthen SQL & Python
+
+✔ Learn Git & GitHub
+
+
+### Technical Skills
+
+**Programming:** Python, SQL, HTML
+
+**Analytics:** Excel, Power BI, Tableau
+
+**Database:** MySQL
+
+**Version Control:** Git, GitHub
+
+## Currently Working On
+
+- Retail Sales SQL Analysis
+- Python Data Analysis
+- GitHub Portfolio
+- Database Systems
 
 ## Connect with Me
 
@@ -45,6 +56,11 @@ Currently, I am building real-world projects to strengthen my skills in:
 
 💼 LinkedIn:
 https://www.linkedin.com/in/advaait-sharma-abb2fb28b
+
+---
+⭐ Always learning.
+📊 Building projects.
+🚀 Working towards becoming a Data Analyst.
 
 <!--
 **codematrix221122/codematrix221122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
